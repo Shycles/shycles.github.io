@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Organizations Cannot Afford to Wait for the Quantum Era | Shai Zayden</title>
+  <meta name="description" content="Organizations should begin migrating to post-quantum cryptography now">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17' fill='none' stroke='%23284fe7' stroke-width='2.5'/%3E%3C/svg%3E">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="index.html"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><g stroke-width="2.8" stroke="#284fe7" stroke-linecap="butt" stroke-linejoin="miter"><path d="M2 7 12 1.8 22 7 12 12.2 2 7Z"/><path d="m1.5 11.6 10.5 5.5 10.5-5.5M1.5 16.6 12 22l10.5-5.4"/></g></svg>Shai Zayden</a>
+<button class="toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="M3 8h18M3 16h18"/></svg></button>
+<nav id="nav"><a href="index.html#about" >About</a><a href="index.html#research" >Research</a><a href="index.html#community" >Community</a><a href="index.html#education" >Education</a><a href="article.html" aria-current="page">Article</a>
+<a class="contactlink" href="index.html#contact"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Contact</a></nav></div></header>
+<main id="main" class="essay">
+<article>
+<div class="lead"><a class="home" href="index.html">Portfolio</a> / Opinion</div>
+<h1>Why Organizations Cannot Afford to Wait for the Quantum Era</h1>
+<div class="byline">Shai Zayden <span>·</span> 6 min read <span>·</span> <a href="#references">References</a></div>
+<div class="prose">
+<!-- EDIT ARTICLE HERE. Each paragraph is between <p> and </p>. Keep the citation links next to the claims. -->
+
+<p>Organizations should begin migrating to post-quantum cryptography now. Although it remains uncertain when quantum computers will be capable of breaking widely used public-key cryptography, transitioning an organization’s entire infrastructure is going to take time. <span class="cite">[<a href="#ref-1" aria-label="Reference 1">1</a>, <a href="#ref-2" aria-label="Reference 2">2</a>]</span></p>
+
+<p>How much time do we have before quantum computing becomes a practical cybersecurity threat? I think organizations should give just as much thought to a question they can start answering today. If they began migrating now, how long would it take them to finish?</p>
+
+<p>Although quantum-resistant cryptographic algorithms are already available, organizations still need time to incorporate them into their existing infrastructure. Depending on the organization, this may require updating software, replacing outdated hardware, and testing systems to ensure they continue to operate properly. I believe organizations should begin addressing these challenges while they still have time to work through them. <span class="cite">[<a href="#ref-3" aria-label="Reference 3">3</a>, <a href="#ref-7" aria-label="Reference 7">7</a>]</span></p>
+
+
+<h2>Why Waiting Is Dangerous</h2>
+<p>One reason organizations should be concerned about quantum computing today is a threat known as “harvest now, decrypt later.” An adversary could collect encrypted communications today and store them in the hope that a future quantum computer will be able to decrypt them. Even if an organization upgrades its systems before that happens, the upgrade cannot protect copies an adversary has already collected. <span class="cite">[<a href="#ref-1" aria-label="Reference 1">1</a>]</span></p>
+
+<p>In Cybersecurity in an Era with Quantum Computers: Will We Be Ready?, Michele Mosca explains how three factors influence the decision to begin migrating. How long does the information need to remain confidential? How long will it take to migrate the systems protecting it? How much time might pass before a quantum computer can break the cryptography those systems use? <span class="cite">[<a href="#ref-2" aria-label="Reference 2">2</a>]</span></p>
+
+<p>Suppose an organization needs to keep each new record confidential for ten years. It expects to take three years to complete its migration. For the sake of this example, assume a quantum computer capable of breaking the old system’s cryptography becomes available in eight years.</p>
+
+<p>Consider a record sent through the old system just before the migration ends in year three. That record needs to remain confidential until year thirteen. If an adversary intercepted it and could decrypt it in year eight, the information could be exposed five years early. <span class="cite">[<a href="#ref-2" aria-label="Reference 2">2</a>]</span></p>
+
+<p>This is why I believe organizations should prioritize systems that handle sensitive information with a long confidentiality lifespan. Every year an organization delays could mean another year of records sent through a system it already knows it needs to replace.</p>
+
+
+<h2>The Technology Already Exists</h2>
+<p>In August 2024, the National Institute of Standards and Technology (NIST) released its first three finalized post-quantum cryptography standards. NIST encouraged organizations to begin integrating these algorithms into their systems as soon as possible. <span class="cite">[<a href="#ref-1" aria-label="Reference 1">1</a>, <a href="#ref-3" aria-label="Reference 3">3</a>]</span></p>
+
+<p>ML-KEM (FIPS 203) allows two parties to establish a shared secret key that they can use to protect their communications. ML-DSA (FIPS 204) allows users to create and verify digital signatures. SLH-DSA (FIPS 205) provides an alternative approach to digital signatures using hash-based cryptography. <span class="cite">[<a href="#ref-4" aria-label="Reference 4">4</a>, <a href="#ref-5" aria-label="Reference 5">5</a>, <a href="#ref-6" aria-label="Reference 6">6</a>]</span></p>
+
+<p>In my opinion, the availability of these standards removes a significant justification for delaying migration. However, the existence of these standards does not automatically make an organization secure. Organizations still need to determine which solutions are appropriate for their systems, implement them, test their functionality and compatibility, and maintain them over time. <span class="cite">[<a href="#ref-7" aria-label="Reference 7">7</a>]</span></p>
+
+
+<h2>Implementation Challenges</h2>
+<p>One of the most significant challenges is compatibility with legacy systems. Older hardware and software may have limited support for newer cryptographic algorithms. Even when an organization can update one application, it may still need that application to communicate with older systems. <span class="cite">[<a href="#ref-7" aria-label="Reference 7">7</a>]</span></p>
+
+<p>Another challenge is the interconnected nature of modern systems. Changing the cryptographic implementation of one system may affect other systems that depend on it. One case study by Khondokar Fida Hasan and his colleagues illustrates how quickly that complexity adds up. The researchers examined a single Microsoft Word document containing sensitive business policies. They looked at how the organization protected the document while it was stored in SharePoint, while it traveled across a network, and while someone was working on it. <span class="cite">[<a href="#ref-8" aria-label="Reference 8">8</a>]</span></p>
+
+<p>If one document requires that much investigation, imagine trying to account for every application, device, and third-party service an organization uses. A team could update the software that stores a document and still overlook how employees send it to one another.</p>
+
+<p>I find operational continuity particularly concerning in operational technology (OT) environments. OT systems monitor or control physical processes, so changes to these systems may affect equipment reliability and human safety. <span class="cite">[<a href="#ref-9" aria-label="Reference 9">9</a>]</span> If an update prevented an operator from seeing an important reading, how would the team know it was safe to continue operating? I would want that question answered during testing, while there was still time to resolve the issue.</p>
+
+<p>Financial and personnel constraints also need to be considered. Organizations may need to hire or train individuals with specialized cryptographic expertise, replace incompatible technology, and allocate additional time and funding toward migration. In their systematic review of post-quantum migration research, Christian Näther and his colleagues identified limited experience, implementation effort, and complexity as major challenges. <span class="cite">[<a href="#ref-7" aria-label="Reference 7">7</a>]</span></p>
+
+
+<h2>How Organizations Should Approach Migration</h2>
+<p>Modern cryptography is used across interconnected systems, including identity services, cloud platforms, network appliances, databases, and third-party applications. Before organizations can begin migrating to post-quantum cryptography, they first need to understand where cryptography is currently being used. <span class="cite">[<a href="#ref-8" aria-label="Reference 8">8</a>]</span></p>
+
+<p>I believe the first step should be establishing a centralized inventory of cryptographic assets. Hasan and his colleagues propose using existing organizational inventories to identify where cryptography is used and how different systems depend on one another. <span class="cite">[<a href="#ref-8" aria-label="Reference 8">8</a>]</span></p>
+
+<p>I would want that inventory to answer a few practical questions about each system. What information does it protect? Which algorithms does it use? Who manages it? If the organization relies on a vendor for updates, when will that vendor support the new standards?</p>
+
+<p>Organizations should then define migration priorities based on risk rather than convenience. I would give particular attention to vulnerable systems that protect sensitive, long-lasting information or support critical operations. I would also consider external exposure, regulatory requirements, vendor readiness, and the time required to make each change safely. These factors help organizations determine where their limited resources will have the greatest impact. <span class="cite">[<a href="#ref-9" aria-label="Reference 9">9</a>]</span></p>
+
+<p>A critical system might take the longest to update. I see that as a reason to begin working on it early. For example, a team could start coordinating with the vendor and testing a replacement while it completes simpler upgrades elsewhere. Starting work on the most important system first does not mean it has to be the first system changed in production.</p>
+
+
+<h2>Quantum Readiness Is an Ongoing Responsibility</h2>
+<p>I believe every organization should begin addressing quantum readiness today. With NIST’s standards already available, organizations have a starting point for assessing their systems and beginning implementation. <span class="cite">[<a href="#ref-3" aria-label="Reference 3">3</a>]</span></p>
+
+<p>However, quantum readiness should not end once post-quantum cryptography has been implemented. As quantum computing continues to advance, organizations should remain informed about new research, emerging vulnerabilities, and changes to cryptographic standards. Maintaining a secure system requires continuously reevaluating its security throughout its lifespan.</p>
+
+<p>My advice to cybersecurity leaders is to pick one of their most sensitive records and follow it through the organization. Find out where it goes, how long it needs to remain confidential, and what it would take to update every system that protects it. If no one can answer those questions today, that is already a good reason to get started.</p>
+
+<!-- END OF ARTICLE -->
+</div><section id="references"><h2>References</h2>
+<ol>
+<li id="ref-1"><a href="https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography">National Institute of Standards and Technology. (2024, updated 2026). What Is Post-Quantum Cryptography?</a></li>
+<li id="ref-2"><a href="https://doi.org/10.1109/MSP.2018.3761723">Mosca, M. (2018). Cybersecurity in an Era with Quantum Computers: Will We Be Ready? IEEE Security &amp; Privacy, 16(5), 38-41.</a></li>
+<li id="ref-3"><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">National Institute of Standards and Technology. (2024, August 13). NIST Releases First 3 Finalized Post-Quantum Encryption Standards.</a></li>
+<li id="ref-4"><a href="https://doi.org/10.6028/NIST.FIPS.203">National Institute of Standards and Technology. (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203.</a></li>
+<li id="ref-5"><a href="https://doi.org/10.6028/NIST.FIPS.204">National Institute of Standards and Technology. (2024). Module-Lattice-Based Digital Signature Standard. FIPS 204.</a></li>
+<li id="ref-6"><a href="https://doi.org/10.6028/NIST.FIPS.205">National Institute of Standards and Technology. (2024). Stateless Hash-Based Digital Signature Standard. FIPS 205.</a></li>
+<li id="ref-7"><a href="https://doi.org/10.1109/ACCESS.2024.3450306">Näther, C., Herzinger, D., Gazdag, S. L., Steghöfer, J. P., Daum, S., &amp; Loebenberger, D. (2024). Migrating Software Systems Toward Post-Quantum Cryptography—A Systematic Literature Review. IEEE Access, 12.</a></li>
+<li id="ref-8"><a href="https://doi.org/10.1109/ACCESS.2024.3360412">Hasan, K. F., Simpson, L., Baee, M. A. R., Islam, C., Rahman, Z., Armstrong, W., Gauravaram, P., &amp; McKague, M. (2024). A Framework for Migrating to Post-Quantum Cryptography: Security Dependency Analysis and Case Studies. IEEE Access, 12, 23427-23450.</a></li>
+<li id="ref-9"><a href="https://doi.org/10.6028/NIST.SP.800-82r3">Stouffer, K., Pease, M., Tang, C., Zimmerman, T., Pillitteri, V., Lightman, S., Hahn, A., Saravia, S., Sherule, A., &amp; Thompson, M. (2023). Guide to Operational Technology (OT) Security. NIST Special Publication 800-82, Revision 3.</a></li>
+</ol></section><a class="btn primary" href="index.html">Back to portfolio</a></article></main>
+<footer class="wrap"><span>© 2026 Shai Zayden</span><a href="#top">Back to top</a></footer>
+<script>
+const toggle = document.querySelector(".toggle");
+const menu = document.querySelector("nav");
+function setMenu(open) {
+  toggle.setAttribute("aria-expanded", String(open));
+  menu.classList.toggle("open", open);
+}
+toggle.onclick = () => setMenu(!menu.classList.contains("open"));
+document.addEventListener("click", e => { if (!toggle.contains(e.target)) setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) {setMenu(false); toggle.focus()} });
+</script>
+</body>
+</html>
